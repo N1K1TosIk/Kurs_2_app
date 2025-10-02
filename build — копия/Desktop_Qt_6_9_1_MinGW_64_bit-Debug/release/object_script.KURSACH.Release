@@ -1,0 +1,14 @@
+release/categorytree.o
+release/findres.o
+release/findsenders.o
+release/hashtable.o
+release/main.o
+release/mainwindow.o
+release/package.o
+release/packagetree.o
+release/sendersdialog.o
+release/moc_findres.o
+release/moc_findsenders.o
+release/moc_mainwindow.o
+release/moc_package.o
+release/moc_sendersdialog.o

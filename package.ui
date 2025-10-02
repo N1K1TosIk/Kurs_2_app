@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>package</class>
+ <widget class="QWidget" name="package">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1169</width>
+    <height>599</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Справочник посылок</string>
+  </property>
+  <widget class="QTabWidget" name="TabWidgetPackage">
+   <property name="geometry">
+    <rect>
+     <x>-6</x>
+     <y>-1</y>
+     <width>1171</width>
+     <height>591</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="DataTabPackage">
+    <attribute name="title">
+     <string>Данные</string>
+    </attribute>
+    <widget class="QTableWidget" name="tableWidget">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>0</y>
+       <width>791</width>
+       <height>551</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QGroupBox" name="groupBoxDataPackage">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>810</x>
+       <y>0</y>
+       <width>351</width>
+       <height>551</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>&quot;Управление данными&quot;</string>
+     </property>
+     <widget class="QWidget" name="formLayoutWidget">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>30</y>
+        <width>311</width>
+        <height>251</height>
+       </rect>
+      </property>
+      <layout class="QFormLayout" name="formLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="PhoneLabelPackage">
+         <property name="text">
+          <string>Телефон</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="RecieverLabelPackage">
+         <property name="text">
+          <string>Получатель</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QLabel" name="WeightLabelPackage">
+         <property name="text">
+          <string>Вес</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="lineEditPhonePackage"/>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineEditRecieverPackage"/>
+       </item>
+       <item row="2" column="1">
+        <widget class="QLineEdit" name="lineEditWeightPackage"/>
+       </item>
+       <item row="3" column="0">
+        <widget class="QLabel" name="DataLabelPackage">
+         <property name="text">
+          <string>Дата отправки</string>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QLineEdit" name="lineEditDataPackage"/>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="verticalLayoutWidget">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>460</y>
+        <width>160</width>
+        <height>80</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QPushButton" name="ButtonAddPackage">
+         <property name="text">
+          <string>Добавить</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="ButtonDelPackage">
+         <property name="text">
+          <string>Удалить</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="DebuggingTabPackage">
+    <attribute name="title">
+     <string>Отладка</string>
+    </attribute>
+    <widget class="QPlainTextEdit" name="plainTextEditPackageDebug">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>10</y>
+       <width>961</width>
+       <height>531</height>
+      </rect>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
